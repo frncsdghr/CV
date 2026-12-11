@@ -75,4 +75,3 @@ Growing in smart technologies, expanding into **large-scale automation**, **IoT 
 [![Email](https://img.shields.io/badge/Email-francoisdagher%40outlook.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:francoisdagher@outlook.com)
 [![GitHub](https://img.shields.io/badge/GitHub-frncsdghr-181717?style=flat&logo=github)](https://github.com/frncsdghr)
 
-Phone: +961 70 269 227
