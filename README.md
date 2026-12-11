@@ -1,94 +1,78 @@
 # François Dagher
 
-**Multidisciplinary Low Voltage Engineer | Smart Home Specialist | Software Developer**
+**Senior Technical Support Engineer & Trainer · Software Developer**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/francois-dagher-8139941a1)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github)](https://github.com/frncsdghr)
+[![Email](https://img.shields.io/badge/Email-francoisdagher%40outlook.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:francoisdagher@outlook.com)
+[![GitHub](https://img.shields.io/badge/GitHub-frncsdghr-181717?style=flat&logo=github)](https://github.com/frncsdghr)
+
+*Low-voltage engineer bridging electrical systems and software: KNX, IP intercom, CCTV, access control, APIs and AI.*
 
 ---
 
-## 👋 About Me
+## Technical expertise
 
-I’m a hands-on Low Voltage Engineer with a strong foundation in both field engineering and software development. I bridge the gap between electrical systems and digital solutions—designing and implementing fully integrated, intelligent environments. My work spans from wiring and commissioning complex smart buildings to developing web applications, APIs, and decentralized apps (dApps) on Solana.
-
-I thrive at the intersection of hardware and software, building systems that are not only functional but also intelligent and future-proof.
-
----
-
-## 🛠️ Technical Skills
-
-| Category | Skills |
-|----------|--------|
-| **Smart Home & Automation** | KNX (Akubela, Schneider, ABB, GEWISS), DALI, IP Intercom, CCTV, Access Control, EAS |
-| **Programming & Web** | Java, Python, C++, HTML, CSS, WordPress, Backend Development, API Integration |
-| **Blockchain & Web3** | Solana, dApp Development, Smart Contracts |
-| **Low Voltage Systems** | Structured Cabling, System Design, Commissioning, Troubleshooting |
+- **Smart home & building automation:** KNX programming, Akubela, DALI, IP intercom (Akuvox), CCTV, access control, EAS
+- **Low-voltage systems:** structured low-voltage infrastructure, installation and commissioning
+- **Programming:** Python, Java, C++, Rust, object-oriented programming
+- **Web:** HTML, CSS, WordPress, backend development
+- **Integration:** API development, system-to-system integration
+- **Design:** fluent in AutoCAD and electrical drawing design
+- **Sales:** client sales support alongside technical work
+- **AI:** proficient with Claude Cowork and Claude Code; implementing LLMs and VLMs for custom projects
 
 ---
 
-## 💼 Experience
+## Professional experience
 
-### Low Voltage Engineer & Smart Home Specialist
-*Current*
+**Senior Technical Support Engineer & Trainer** · Techtrade Business Systems, Lebanon · *November 2023 – Present*
 
-- Design, install, and commission KNX-based smart home systems (Akubela, Schneider, ABB, GEWISS) with DALI lighting control.
-- Deploy IP intercom,PBX(GRANDSTREAM), CCTV, and access control solutions for residential and commercial projects.
-- Manage and maintain structured low-voltage infrastructure ensuring reliability and scalability.
-- Bridge field engineering with digital tools to create fully integrated intelligent environments.
+- Lead the technical team through installation, configuration and programming of smart-building systems, from design to handover.
+- Coordinate with clients, electricians, interior designers and architects from early design through project completion.
+- Solve on-site problems and carry out R&D to create integration solutions.
+- Serve as main trainer for the in-house team and for other system integrators and companies.
+- Develop APIs and software that integrate systems with each other.
+- Provide technical support to all Techtrade clients and assist with sales.
+- Work with brands including KNX, Akuvox, Akubela, Tiandy, Schneider, ABB and GEWISS.
 
-### Web Developer & Technical Support
-*Current*
+**Freelance Programmer & Web Developer** · Self-employed, Lebanon · *January 2019 – Present*
 
-- Maintain and update two company websites, ensuring performance, security, and uptime.
-- Develop custom tools and backend features to streamline internal processes.
-- Build and maintain web applications using HTML, CSS, WordPress, and backend technologies.
-
-### Software & Blockchain Developer
-*Personal Projects*
-
-- Created multiple applications and tools, available on GitHub.
-- Developed decentralized applications (dApps) on Solana, working with APIs and smart contracts.
-- Continuously explore new technologies in IoT, automation, and Web3.
+- Build and upgrade websites, from basic sites to advanced, feature-rich ones (HTML, CSS, WordPress, backend).
+- Design and develop a new software product independently, from concept to build.
 
 ---
 
-## 📌 Featured Projects
+## Education
 
-### Solana dApps & Tools
-- Built decentralized applications leveraging Solana’s blockchain for various use cases.
-- Integrated APIs to interact with on-chain data and wallets.
-
-### Company Websites
-- Full maintenance and updates for two business websites, including performance optimization and content management.
-
-### Smart Home Integrations
-- Implemented KNX-based automation projects combining lighting, shading, HVAC, and multimedia control.
-- Custom programming and system commissioning for high-end residential and commercial spaces.
+- **BT, Computer Programming** · ITBC, Lebanon · *2019 – 2022*
+- **Bachelor's studies in Computer Science** · *Two years completed*
 
 ---
 
-## 🎓 Education
+## Certifications
 
-*Details available upon request — focused on low voltage systems, programming, and automation technologies.*
-
----
-
-## 🚀 Goals & Interests
-
-I aim to grow in the field of smart technologies, expanding into **large-scale automation**, **IoT integration**, and **tech-driven management systems**. I’m always open to new challenges, collaborations, and innovative projects in:
-
-- Smart buildings and cities
-- Low voltage infrastructure
-- Tech-enabled environments
-- Web3 and blockchain automation
+- KNX ecampus
+- Akuvox Certified Intercom Associate
+- Akuvox Certified Intercom Professional
 
 ---
 
-## 📫 Let’s Connect
+## Languages
 
-- **LinkedIn:** [linkedin.com/in/francois-dagher-8139941a1](https://www.linkedin.com/in/francois-dagher-8139941a1)
-- **GitHub:** [github.com/frncsdghr](https://github.com/frncsdghr)
-- **EMAIL:** [francoisdagher@outlook.com]
+Arabic · English · French
+
 ---
 
-*This CV is a living document — check back for updates on new projects and skills!*
+## Professional development & interests
+
+Growing in smart technologies, expanding into **large-scale automation**, **IoT integration**, and **tech-driven management systems**. Open to new challenges, collaborations and innovative projects in smart buildings, low-voltage infrastructure and tech-enabled environments.
+
+---
+
+## Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/francois-dagher-8139941a1)
+[![Email](https://img.shields.io/badge/Email-francoisdagher%40outlook.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:francoisdagher@outlook.com)
+[![GitHub](https://img.shields.io/badge/GitHub-frncsdghr-181717?style=flat&logo=github)](https://github.com/frncsdghr)
+
+Phone: +961 70 269 227
