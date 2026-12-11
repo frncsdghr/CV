@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>François Dagher · CV</title>
+<meta name="description" content="François Dagher, Senior Technical Support Engineer and Trainer, Software Developer. Low-voltage, KNX and smart-home systems, IP intercom, APIs and AI.">
+<style>
+  :root {
+    --bg: #f6f4ef;
+    --surface: #ffffff;
+    --ink: #1d2328;
+    --muted: #5d6870;
+    --line: #e2dfd6;
+    --accent: #0f6e6e;
+    --accent-soft: #e3f1f0;
+    --side: #1f3a40;
+    --side-ink: #e9f1f0;
+    --radius: 14px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #101516;
+      --surface: #171d1f;
+      --ink: #e8eded;
+      --muted: #9aa7ab;
+      --line: #2a3437;
+      --accent: #5fc7c4;
+      --accent-soft: #1d2f30;
+      --side: #0b1f22;
+      --side-ink: #dbeceb;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #101516;
+    --surface: #171d1f;
+    --ink: #e8eded;
+    --muted: #9aa7ab;
+    --line: #2a3437;
+    --accent: #5fc7c4;
+    --accent-soft: #1d2f30;
+    --side: #0b1f22;
+    --side-ink: #dbeceb;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .page { max-width: 980px; margin: 0 auto; padding: 32px 16px 48px; }
+
+  header.hero {
+    background: var(--side);
+    color: var(--side-ink);
+    border-radius: var(--radius);
+    padding: 36px 32px;
+    display: grid;
+    gap: 10px;
+  }
+  header.hero h1 { margin: 0; font-size: clamp(28px, 5vw, 40px); letter-spacing: -0.02em; }
+  .headline { margin: 0; font-size: 18px; opacity: 0.92; }
+  .contact { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 10px; font-size: 14px; }
+  .contact a, .contact span { color: var(--side-ink); text-decoration: none; opacity: 0.9; }
+  .contact a:hover, .contact a:focus { text-decoration: underline; }
+
+  .grid { display: grid; gap: 16px; margin-top: 16px; }
+  @media (min-width: 760px) {
+    .grid { grid-template-columns: 1.65fr 1fr; align-items: start; }
+  }
+
+  section.card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 22px 24px;
+  }
+  section.card h2 {
+    margin: 0 0 12px;
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  section.card p { margin: 0 0 10px; }
+  section.card p:last-child { margin-bottom: 0; }
+
+  .job { margin: 0 0 18px; }
+  .job:last-child { margin-bottom: 0; }
+  .job-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; align-items: baseline; }
+  .job-title { font-weight: 650; font-size: 17px; margin: 0; }
+  .job-meta { color: var(--muted); font-size: 14px; margin: 0 0 6px; }
+  ul.bullets { margin: 0; padding-left: 18px; }
+  ul.bullets li { margin: 4px 0; }
+
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag {
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .skill-group + .skill-group { margin-top: 14px; }
+  .skill-group h3 { margin: 0 0 6px; font-size: 15px; }
+  .skill-group p { margin: 0; color: var(--muted); font-size: 15px; }
+
+  ul.plain { list-style: none; margin: 0; padding: 0; }
+  ul.plain li { padding: 8px 0; border-top: 1px solid var(--line); }
+  ul.plain li:first-child { border-top: 0; padding-top: 0; }
+  .edu-school { font-weight: 650; margin: 0; }
+  .edu-detail { color: var(--muted); font-size: 15px; margin: 2px 0 0; }
+
+  footer.foot { color: var(--muted); font-size: 13px; text-align: center; margin-top: 20px; }
+
+  @media print {
+    body { background: #fff; color: #000; font-size: 11pt; }
+    .page { padding: 0; max-width: none; }
+    header.hero { background: #fff; color: #000; border: 1px solid #000; }
+    .contact a, .contact span { color: #000; }
+    section.card { border: 1px solid #bbb; break-inside: avoid; }
+    section.card h2, .tag { color: #000; background: none; border: 1px solid #999; }
+    footer.foot { display: none; }
+  }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header class="hero">
+    <h1>François Dagher</h1>
+    <p class="headline">Senior Technical Support Engineer &amp; Trainer · Software Developer</p>
+    <div class="contact">
+      <span>Beirut, Lebanon</span>
+      <a href="mailto:francoisdagher@outlook.com">francoisdagher@outlook.com</a>
+      <span>+961 70 269 227</span>
+      <a href="https://www.linkedin.com/in/francois-dagher-8139941a1">LinkedIn</a>
+      <a href="https://github.com/frncsdghr">GitHub</a>
+    </div>
+  </header>
+
+  <div class="grid">
+
+    <div>
+      <section class="card">
+        <h2>Summary</h2>
+        <p>Low-voltage and smart-home engineer with a strong software background. Leads technical teams through the installation, configuration and programming of KNX, IP intercom, CCTV and access-control systems, and builds APIs and software that connect these systems. Trains internal teams and partner integrators.</p>
+      </section>
+
+      <section class="card" style="margin-top:16px">
+        <h2>Experience</h2>
+
+        <article class="job">
+          <div class="job-head">
+            <p class="job-title">Senior Technical Support Engineer &amp; Trainer</p>
+          </div>
+          <p class="job-meta">Techtrade Business Systems, Lebanon · November 2023 – Present</p>
+          <ul class="bullets">
+            <li>Lead the technical team through installation, configuration and programming of smart-building systems, from design to handover.</li>
+            <li>Coordinate with clients, electricians, interior designers and architects from early design through project completion.</li>
+            <li>Solve on-site problems and carry out R&amp;D to create integration solutions.</li>
+            <li>Serve as main trainer for the in-house team and for other system integrators and companies.</li>
+            <li>Develop APIs and software that integrate systems with each other.</li>
+            <li>Provide technical support to all Techtrade clients and assist with sales.</li>
+            <li>Work with brands including KNX, Akuvox, Akubela, Tiandy, Schneider, ABB and GEWISS.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <p class="job-title">Freelance Programmer &amp; Web Developer</p>
+          </div>
+          <p class="job-meta">Self-employed, Lebanon · January 2019 – Present</p>
+          <ul class="bullets">
+            <li>Build and upgrade websites, from basic sites to advanced, feature-rich ones (HTML, CSS, WordPress, backend).</li>
+            <li>Design and develop a new software product independently, from concept to build.</li>
+          </ul>
+        </article>
+      </section>
+    </div>
+
+    <div>
+      <section class="card">
+        <h2>Skills</h2>
+        <div class="skill-group">
+          <h3>Smart home &amp; building automation</h3>
+          <p>KNX programming, Akubela, DALI, IP intercom (Akuvox), CCTV, access control, EAS</p>
+        </div>
+        <div class="skill-group">
+          <h3>Low-voltage systems</h3>
+          <p>Structured low-voltage infrastructure, installation and commissioning</p>
+        </div>
+        <div class="skill-group">
+          <h3>Programming</h3>
+          <p>Python, Java, C++, Rust, object-oriented programming</p>
+        </div>
+        <div class="skill-group">
+          <h3>Web</h3>
+          <p>HTML, CSS, WordPress, backend development</p>
+        </div>
+        <div class="skill-group">
+          <h3>Integration</h3>
+          <p>API development, system-to-system integration</p>
+        </div>
+        <div class="skill-group">
+          <h3>Design</h3>
+          <p>Fluent in AutoCAD and electrical drawing design</p>
+        </div>
+        <div class="skill-group">
+          <h3>Sales</h3>
+          <p>Client sales support alongside technical work</p>
+        </div>
+        <div class="skill-group">
+          <h3>AI</h3>
+          <p>Proficient with Claude Cowork and Claude Code; implementing LLMs and VLMs for custom projects</p>
+        </div>
+      </section>
+
+      <section class="card" style="margin-top:16px">
+        <h2>Certifications</h2>
+        <div class="tags">
+          <span class="tag">KNX ecampus</span>
+          <span class="tag">Akuvox Certified Intercom Associate</span>
+          <span class="tag">Akuvox Certified Intercom Professional</span>
+        </div>
+      </section>
+
+      <section class="card" style="margin-top:16px">
+        <h2>Education</h2>
+        <ul class="plain">
+          <li>
+            <p class="edu-school">BT, Computer Programming</p>
+            <p class="edu-detail">ITBC, Lebanon · 2019 – 2022</p>
+          </li>
+          <li>
+            <p class="edu-school">Bachelor's studies in Computer Science</p>
+            <p class="edu-detail">Two years completed</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="card" style="margin-top:16px">
+        <h2>Languages</h2>
+        <div class="tags">
+          <span class="tag">Arabic</span>
+          <span class="tag">English</span>
+          <span class="tag">French</span>
+        </div>
+      </section>
+    </div>
+
+  </div>
+
+  <footer class="foot">Last updated December 2026</footer>
+</main>
+</body>
+</html>
